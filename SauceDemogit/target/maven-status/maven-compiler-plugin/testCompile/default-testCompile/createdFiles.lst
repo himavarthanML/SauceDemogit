@@ -1,0 +1,6 @@
+BackgroundStepDefinitions\BackgroundTestDefinitions.class
+StepDefinitions\PageFactoryLoginStepsDefinition.class
+PageFactory\loginPageFactory.class
+pageObjects\loginPage.class
+TestRunner\CucumberTestRunnerforTags.class
+PageFactory\homePageFactory.class
